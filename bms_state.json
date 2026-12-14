@@ -40,6 +40,16 @@
       "price": "354.00",
       "status": "0"
     },
+    "Dune: Part Three|MRAD|9769|20261218|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Miraj Cinemas: Anand Mall and Movies, Narsingi",
+      "time": "08:00 PM",
+      "date": "20261218",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
     "Dune: Part Three|STHD|7453|20261218|2D|NORMAL": {
       "movie": "Dune: Part Three",
       "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
@@ -300,6 +310,16 @@
       "price": "354.00",
       "status": "0"
     },
+    "Dune: Part Three|MRAD|9774|20261219|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Miraj Cinemas: Anand Mall and Movies, Narsingi",
+      "time": "08:00 PM",
+      "date": "20261219",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
     "Dune: Part Three|STHD|7476|20261219|2D|NORMAL": {
       "movie": "Dune: Part Three",
       "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
@@ -559,6 +579,16 @@
       "cat": "VIP",
       "price": "354.00",
       "status": "0"
+    },
+    "Dune: Part Three|MRAD|9779|20261220|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Miraj Cinemas: Anand Mall and Movies, Narsingi",
+      "time": "08:00 PM",
+      "date": "20261220",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
     },
     "Dune: Part Three|STHD|7479|20261220|2D|NORMAL": {
       "movie": "Dune: Part Three",
@@ -1348,7 +1378,7 @@
       "format": "4DX",
       "cat": "4DX",
       "price": "413.00",
-      "status": "0"
+      "status": "1"
     },
     "Dune: Part Three|PVFS|49119|20261218|4DX|4DX": {
       "movie": "Dune: Part Three",
@@ -1368,7 +1398,7 @@
       "format": "4DX",
       "cat": "4DX",
       "price": "413.00",
-      "status": "1"
+      "status": "0"
     },
     "Dune: Part Three|PIIC|35851|20261218|4DX|CLASSIC ROWS": {
       "movie": "Dune: Part Three",
@@ -1418,7 +1448,7 @@
       "format": "4DX",
       "cat": "4DX",
       "price": "413.00",
-      "status": "1"
+      "status": "0"
     },
     "Dune: Part Three|PIIC|35853|20261219|4DX|CLASSIC ROWS": {
       "movie": "Dune: Part Three",
@@ -1428,7 +1458,7 @@
       "format": "4DX",
       "cat": "CLASSIC ROWS",
       "price": "590.00",
-      "status": "0"
+      "status": "1"
     },
     "Dune: Part Three|PIIC|35854|20261219|4DX|CLASSIC ROWS": {
       "movie": "Dune: Part Three",
@@ -1478,7 +1508,7 @@
       "format": "4DX",
       "cat": "CLASSIC ROWS",
       "price": "590.00",
-      "status": "0"
+      "status": "1"
     },
     "Dune: Part Three|PIIC|35856|20261220|4DX|CLASSIC ROWS": {
       "movie": "Dune: Part Three",
@@ -1510,213 +1540,203 @@
       "price": "413.00",
       "status": "1"
     },
-    "Dune: Part Three|ACEV|26397|20261216|EPIQ|RECLINERS": {
+    "Dune: Part Three|ALUC|7710|20261217|DOLBY CINEMA 2D|PLATINUM": {
       "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "07:15 PM",
-      "date": "20261216",
-      "format": "EPIQ",
-      "cat": "RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26397|20261216|EPIQ|GOLD": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "07:15 PM",
-      "date": "20261216",
-      "format": "EPIQ",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26397|20261216|EPIQ|LOUNGERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "07:15 PM",
-      "date": "20261216",
-      "format": "EPIQ",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26398|20261216|EPIQ|RECLINERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "10:35 PM",
-      "date": "20261216",
-      "format": "EPIQ",
-      "cat": "RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26398|20261216|EPIQ|GOLD": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "10:35 PM",
-      "date": "20261216",
-      "format": "EPIQ",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26398|20261216|EPIQ|LOUNGERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "10:35 PM",
-      "date": "20261216",
-      "format": "EPIQ",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26399|20261217|EPIQ|RECLINERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "10:55 PM",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:15 PM",
       "date": "20261217",
-      "format": "EPIQ",
-      "cat": "RECLINERS",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "PLATINUM",
       "price": "350.00",
       "status": "0"
     },
-    "Dune: Part Three|ACEV|26399|20261217|EPIQ|GOLD": {
+    "Dune: Part Three|ALUC|7710|20261217|DOLBY CINEMA 2D|DIRECTOR CHOICE": {
       "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "10:55 PM",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:15 PM",
       "date": "20261217",
-      "format": "EPIQ",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "1"
+      "format": "DOLBY CINEMA 2D",
+      "cat": "DIRECTOR CHOICE",
+      "price": "350.00",
+      "status": "0"
     },
-    "Dune: Part Three|ACEV|26399|20261217|EPIQ|LOUNGERS": {
+    "Dune: Part Three|ALUC|7710|20261217|DOLBY CINEMA 2D|GOLD": {
       "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "10:55 PM",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:15 PM",
       "date": "20261217",
-      "format": "EPIQ",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26255|20261218|EPIQ|RECLINERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "04:35 PM",
-      "date": "20261218",
-      "format": "EPIQ",
-      "cat": "RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26255|20261218|EPIQ|GOLD": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "04:35 PM",
-      "date": "20261218",
-      "format": "EPIQ",
+      "format": "DOLBY CINEMA 2D",
       "cat": "GOLD",
       "price": "295.00",
       "status": "1"
     },
-    "Dune: Part Three|ACEV|26255|20261218|EPIQ|LOUNGERS": {
+    "Dune: Part Three|ALUC|7710|20261217|DOLBY CINEMA 2D|GOLD.": {
       "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "04:35 PM",
-      "date": "20261218",
-      "format": "EPIQ",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "1"
-    },
-    "Dune: Part Three|ACEV|26400|20261218|EPIQ|RECLINERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "11:00 PM",
-      "date": "20261218",
-      "format": "EPIQ",
-      "cat": "RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Dune: Part Three|ACEV|26400|20261218|EPIQ|GOLD": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "11:00 PM",
-      "date": "20261218",
-      "format": "EPIQ",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "1"
-    },
-    "Dune: Part Three|ACEV|26400|20261218|EPIQ|LOUNGERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "11:00 PM",
-      "date": "20261218",
-      "format": "EPIQ",
-      "cat": "LOUNGERS",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:15 PM",
+      "date": "20261217",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD.",
       "price": "295.00",
       "status": "2"
     },
-    "Dune: Part Three|ACEV|26571|20261219|EPIQ|RECLINERS": {
+    "Dune: Part Three|ALUC|7995|20261218|DOLBY CINEMA 2D|PLATINUM": {
       "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "04:35 PM",
-      "date": "20261219",
-      "format": "EPIQ",
-      "cat": "RECLINERS",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261218",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "PLATINUM",
       "price": "350.00",
       "status": "0"
     },
-    "Dune: Part Three|ACEV|26571|20261219|EPIQ|GOLD": {
+    "Dune: Part Three|ALUC|7995|20261218|DOLBY CINEMA 2D|DIRECTOR CHOICE": {
       "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "04:35 PM",
-      "date": "20261219",
-      "format": "EPIQ",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "1"
-    },
-    "Dune: Part Three|ACEV|26571|20261219|EPIQ|LOUNGERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "04:35 PM",
-      "date": "20261219",
-      "format": "EPIQ",
-      "cat": "LOUNGERS",
-      "price": "295.00",
-      "status": "1"
-    },
-    "Dune: Part Three|ACEV|26572|20261219|EPIQ|RECLINERS": {
-      "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "11:00 PM",
-      "date": "20261219",
-      "format": "EPIQ",
-      "cat": "RECLINERS",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261218",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "DIRECTOR CHOICE",
       "price": "350.00",
       "status": "0"
     },
-    "Dune: Part Three|ACEV|26572|20261219|EPIQ|GOLD": {
+    "Dune: Part Three|ALUC|7995|20261218|DOLBY CINEMA 2D|GOLD": {
       "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "11:00 PM",
-      "date": "20261219",
-      "format": "EPIQ",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261218",
+      "format": "DOLBY CINEMA 2D",
       "cat": "GOLD",
+      "price": "295.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|7995|20261218|DOLBY CINEMA 2D|GOLD.": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261218",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD.",
       "price": "295.00",
       "status": "2"
     },
-    "Dune: Part Three|ACEV|26572|20261219|EPIQ|LOUNGERS": {
+    "Dune: Part Three|ALUC|7996|20261218|DOLBY CINEMA 2D|PLATINUM": {
       "movie": "Dune: Part Three",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "11:00 PM",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261218",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|7996|20261218|DOLBY CINEMA 2D|DIRECTOR CHOICE": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261218",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "DIRECTOR CHOICE",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|7996|20261218|DOLBY CINEMA 2D|GOLD": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261218",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|7996|20261218|DOLBY CINEMA 2D|GOLD.": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261218",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD.",
+      "price": "295.00",
+      "status": "2"
+    },
+    "Dune: Part Three|ALUC|8025|20261219|DOLBY CINEMA 2D|PLATINUM": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
       "date": "20261219",
-      "format": "EPIQ",
-      "cat": "LOUNGERS",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8025|20261219|DOLBY CINEMA 2D|DIRECTOR CHOICE": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261219",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "DIRECTOR CHOICE",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8025|20261219|DOLBY CINEMA 2D|GOLD": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261219",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8025|20261219|DOLBY CINEMA 2D|GOLD.": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261219",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD.",
+      "price": "295.00",
+      "status": "2"
+    },
+    "Dune: Part Three|ALUC|8028|20261219|DOLBY CINEMA 2D|PLATINUM": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261219",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8028|20261219|DOLBY CINEMA 2D|DIRECTOR CHOICE": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261219",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "DIRECTOR CHOICE",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8028|20261219|DOLBY CINEMA 2D|GOLD": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261219",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "Dune: Part Three|ALUC|8028|20261219|DOLBY CINEMA 2D|GOLD.": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261219",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD.",
       "price": "295.00",
       "status": "2"
     }
