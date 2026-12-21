@@ -1,5244 +1,1124 @@
 {
   "shows": {
-    "Avengers: Doomsday|ACPM|73987|20261221|2D|PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "11:20 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "PLATINUM",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73987|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "11:20 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73987|20261221|2D|SOFA B": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "11:20 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA B",
-      "price": "200.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACPM|73987|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "11:20 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73987|20261221|2D|SOFA A": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "11:20 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA A",
-      "price": "200.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACPM|73987|20261221|2D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "11:20 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RECLINER",
-      "price": "225.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACPM|73988|20261221|2D|PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "02:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "PLATINUM",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73988|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "02:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73988|20261221|2D|SOFA B": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "02:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA B",
-      "price": "200.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ACPM|73988|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "02:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73988|20261221|2D|SOFA A": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "02:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA A",
-      "price": "200.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ACPM|73988|20261221|2D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "02:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RECLINER",
-      "price": "225.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|ACPM|73989|20261221|2D|PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "06:20 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "PLATINUM",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73989|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "06:20 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73989|20261221|2D|SOFA B": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "06:20 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA B",
-      "price": "200.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACPM|73989|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "06:20 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73989|20261221|2D|SOFA A": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "06:20 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA A",
-      "price": "200.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACPM|73989|20261221|2D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "06:20 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RECLINER",
-      "price": "225.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACPM|73990|20261221|2D|PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "09:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "PLATINUM",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73990|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "09:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73990|20261221|2D|SOFA B": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "09:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA B",
-      "price": "200.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACPM|73990|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "09:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73990|20261221|2D|SOFA A": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "09:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA A",
-      "price": "200.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACPM|73990|20261221|2D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "09:40 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RECLINER",
-      "price": "225.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACEV|28034|20261221|2D|RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "04:05 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACEV|28034|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "04:05 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACEV|28035|20261221|2D|RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "07:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACEV|28035|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ART CINEMAS: Vanasthalipuram",
-      "time": "07:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACAS|41318|20261221|2D|SEMI RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "10:25 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SEMI RECLINERS",
-      "price": "350.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACAS|41318|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "10:25 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACAS|41319|20261221|2D|SEMI RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
+    "Dune: Part Three|CMMA|10540|20261221|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
       "time": "01:00 PM",
       "date": "20261221",
       "format": "2D",
-      "cat": "SEMI RECLINERS",
-      "price": "350.00",
-      "status": "0"
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "3"
     },
-    "Avengers: Doomsday|ACAS|41319|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
+    "Dune: Part Three|CMMA|10540|20261221|2D|VIP": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
       "time": "01:00 PM",
       "date": "20261221",
       "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACAS|41320|20261221|2D|SEMI RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "04:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SEMI RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACAS|41320|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "04:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACAS|41321|20261221|2D|SEMI RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "07:10 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SEMI RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACAS|41321|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "07:10 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACAS|41322|20261221|2D|SEMI RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SEMI RECLINERS",
-      "price": "350.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACAS|41322|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50352|20261221|2D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "08:35 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RECLINER",
+      "cat": "VIP",
       "price": "354.00",
-      "status": "1"
+      "status": "2"
     },
-    "Avengers: Doomsday|PVFS|50352|20261221|2D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "08:35 AM",
+    "Dune: Part Three|CMMA|10542|20261221|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "07:50 PM",
       "date": "20261221",
       "format": "2D",
-      "cat": "CLASSIC",
+      "cat": "NORMAL",
       "price": "295.00",
       "status": "3"
     },
-    "Avengers: Doomsday|PVFS|50330|20261221|2D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "06:35 PM",
+    "Dune: Part Three|CMMA|10542|20261221|2D|VIP": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "07:50 PM",
       "date": "20261221",
       "format": "2D",
-      "cat": "RECLINER",
-      "price": "354.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|PVFS|50330|20261221|2D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "06:35 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12964|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|MAHM|12964|20261221|2D|MAHARAJA CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MAHARAJA CIRCLE",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12964|20261221|2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "DRESS CIRCLE",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12964|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12965|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|MAHM|12965|20261221|2D|MAHARAJA CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MAHARAJA CIRCLE",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12965|20261221|2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "DRESS CIRCLE",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12965|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12966|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|MAHM|12966|20261221|2D|MAHARAJA CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MAHARAJA CIRCLE",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12966|20261221|2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "DRESS CIRCLE",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12966|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12967|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|MAHM|12967|20261221|2D|MAHARAJA CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MAHARAJA CIRCLE",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12967|20261221|2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "DRESS CIRCLE",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MAHM|12967|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mallikarjuna 70mm A/C DTS: Kukatpally",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CPHY|82781|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cineplanet Multiplex: Kompally",
-      "time": "01:25 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CPHY|82783|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cineplanet Multiplex: Kompally",
-      "time": "07:25 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CPHY|82849|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cineplanet Multiplex: Kompally",
-      "time": "10:35 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|HMHD|2368|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "BR Hitech 70mm: Madhapur",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|HMHD|2368|20261221|2D|RESERVED": {
-      "movie": "Avengers: Doomsday",
-      "venue": "BR Hitech 70mm: Madhapur",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RESERVED",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|HMHD|2368|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "BR Hitech 70mm: Madhapur",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|HMHD|2368|20261221|2D|THIRD CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "BR Hitech 70mm: Madhapur",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "THIRD CLASS",
-      "price": "50.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|HMHD|2370|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "BR Hitech 70mm: Madhapur",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|HMHD|2370|20261221|2D|RESERVED": {
-      "movie": "Avengers: Doomsday",
-      "venue": "BR Hitech 70mm: Madhapur",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RESERVED",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|HMHD|2370|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "BR Hitech 70mm: Madhapur",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|HMHD|2370|20261221|2D|THIRD CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "BR Hitech 70mm: Madhapur",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "THIRD CLASS",
-      "price": "50.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|IOMH|13513|20261221|2D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "12:25 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "PRIME ROWS",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACHI|32612|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Sha & Shahensha: Chintal",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACHI|32612|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Sha & Shahensha: Chintal",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACHI|32613|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Sha & Shahensha: Chintal",
-      "time": "02:45 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACHI|32613|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Sha & Shahensha: Chintal",
-      "time": "02:45 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACHI|32614|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Sha & Shahensha: Chintal",
-      "time": "06:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACHI|32614|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Sha & Shahensha: Chintal",
-      "time": "06:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACHI|32615|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Sha & Shahensha: Chintal",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACHI|32615|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Sha & Shahensha: Chintal",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|APNS|7617|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "12:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|APNS|7617|20261221|2D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "12:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|APNS|7618|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "03:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|APNS|7618|20261221|2D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "03:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|APNS|7619|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|APNS|7619|20261221|2D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|APNS|7620|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|APNS|7620|20261221|2D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SPCB|2536|20261221|2D|SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Super Cinema: Balapur",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA",
-      "price": "225.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SPCB|2536|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Super Cinema: Balapur",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SPCB|2536|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Super Cinema: Balapur",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SPCB|2536|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Super Cinema: Balapur",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SPCB|2537|20261221|2D|SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Super Cinema: Balapur",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SOFA",
-      "price": "225.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SPCB|2537|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Super Cinema: Balapur",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SPCB|2537|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Super Cinema: Balapur",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SPCB|2537|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Super Cinema: Balapur",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SUDA|4229|20261221|2D|UPPER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "UPPER BALCONY",
-      "price": "250.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SUDA|4229|20261221|2D|LOWER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "LOWER BALCONY",
-      "price": "250.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SUDA|4229|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SUDA|4229|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sudarshan 35MM 4k Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASJY|5016|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Jyothi: RC Puram",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASJY|5016|20261221|2D|FAMILY CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Jyothi: RC Puram",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FAMILY CIRCLE",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASJY|5016|20261221|2D|1ST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Jyothi: RC Puram",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "1ST CLASS",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASJY|5016|20261221|2D|2ND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Jyothi: RC Puram",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "2ND CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASJY|5060|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Jyothi: RC Puram",
-      "time": "06:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASJY|5060|20261221|2D|FAMILY CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Jyothi: RC Puram",
-      "time": "06:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FAMILY CIRCLE",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASJY|5060|20261221|2D|1ST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Jyothi: RC Puram",
-      "time": "06:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "1ST CLASS",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASJY|5060|20261221|2D|2ND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Jyothi: RC Puram",
-      "time": "06:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "2ND CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4326|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4326|20261221|2D|MIDDLE CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MIDDLE CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4326|20261221|2D|MASS CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MASS CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4327|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "02:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4327|20261221|2D|MIDDLE CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "02:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MIDDLE CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4327|20261221|2D|MASS CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "02:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MASS CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4328|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4328|20261221|2D|MIDDLE CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MIDDLE CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4328|20261221|2D|MASS CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MASS CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4329|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4329|20261221|2D|MIDDLE CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MIDDLE CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARYH|4329|20261221|2D|MASS CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Rajya Lakshmi: Uppal",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "MASS CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VTRB|11356|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vijetha 70MM 4k Atmos: Borabanda",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VTRB|11356|20261221|2D|Dress Circle": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vijetha 70MM 4k Atmos: Borabanda",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Dress Circle",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VTRB|11380|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vijetha 70MM 4k Atmos: Borabanda",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VTRB|11380|20261221|2D|Dress Circle": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vijetha 70MM 4k Atmos: Borabanda",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Dress Circle",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2052|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|MCKT|2052|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2052|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2052|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2053|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|MCKT|2053|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2053|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2053|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2054|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|MCKT|2054|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2054|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2054|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2055|20261221|2D|BOX": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BOX",
-      "price": "175.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|MCKT|2055|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2055|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|MCKT|2055|20261221|2D|SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Mahalaxmi Complex: Kothapet",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SECOND CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34623|20261221|2D|Recliner": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "07:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Recliner",
-      "price": "350.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34623|20261221|2D|Gold": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "07:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Gold",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34623|20261221|2D|Silver": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "07:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Silver",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VAJA|28482|20261221|2D|First Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vyjayanthi Cinema A/C 4K Laser Dolby 7.1: Nacharam",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "First Class",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VAJA|28482|20261221|2D|Second Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vyjayanthi Cinema A/C 4K Laser Dolby 7.1: Nacharam",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Second Class",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VAJA|28482|20261221|2D|Balcony": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vyjayanthi Cinema A/C 4K Laser Dolby 7.1: Nacharam",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Balcony",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VAJA|28489|20261221|2D|Second Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vyjayanthi Cinema A/C 4K Laser Dolby 7.1: Nacharam",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Second Class",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VAJA|28489|20261221|2D|First Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vyjayanthi Cinema A/C 4K Laser Dolby 7.1: Nacharam",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "First Class",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|VAJA|28489|20261221|2D|Balcony": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Vyjayanthi Cinema A/C 4K Laser Dolby 7.1: Nacharam",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Balcony",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16764|20261221|2D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "SILVER",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16764|20261221|2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16764|20261221|2D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "RECLINER",
-      "price": "350.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PTTH|29215|20261221|2D|Balcony.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Alankar (Pratap Theatre): Langer House",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Balcony.",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PTTH|29215|20261221|2D|Second Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Alankar (Pratap Theatre): Langer House",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Second Class",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PTTH|29215|20261221|2D|Third Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Alankar (Pratap Theatre): Langer House",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "Third Class",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRCS|11720|20261221|2D|PREMIUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prashant Cinema: Secunderabad (Newly Renovated)",
-      "time": "02:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "PREMIUM",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRCS|11720|20261221|2D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prashant Cinema: Secunderabad (Newly Renovated)",
-      "time": "02:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "ROYAL",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRCS|11720|20261221|2D|LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prashant Cinema: Secunderabad (Newly Renovated)",
-      "time": "02:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "LOWER CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRCS|11722|20261221|2D|PREMIUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prashant Cinema: Secunderabad (Newly Renovated)",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "PREMIUM",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRCS|11722|20261221|2D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prashant Cinema: Secunderabad (Newly Renovated)",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "ROYAL",
-      "price": "100.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRCS|11722|20261221|2D|LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prashant Cinema: Secunderabad (Newly Renovated)",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "LOWER CLASS",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|BJNG|1958|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Bhujanga 70MM: Jeedimetla",
-      "time": "02:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|BJNG|1958|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Bhujanga 70MM: Jeedimetla",
-      "time": "02:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "125.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|BJNG|1960|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Bhujanga 70MM: Jeedimetla",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|BJNG|1960|20261221|2D|FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Bhujanga 70MM: Jeedimetla",
-      "time": "09:00 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "FIRST CLASS",
-      "price": "125.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCA|3057|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|SRCA|3057|20261221|2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "DRESS CIRCLE",
-      "price": "150.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|SRCA|3058|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCA|3058|20261221|2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "DRESS CIRCLE",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCA|3059|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
-      "time": "06:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|SRCA|3059|20261221|2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
-      "time": "06:15 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "DRESS CIRCLE",
-      "price": "150.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|SRCA|3060|20261221|2D|BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCA|3060|20261221|2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramana 70MM 4K Laser & Dolby 7.1: Amberpet",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "2D",
-      "cat": "DRESS CIRCLE",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|73999|20261221|3D|PLATINUM 3D": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PLATINUM 3D",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|74000|20261221|3D|PLATINUM 3D": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "02:50 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PLATINUM 3D",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|74001|20261221|3D|PLATINUM 3D": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PLATINUM 3D",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|74002|20261221|3D|PLATINUM 3D": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PLATINUM 3D",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACAS|41330|20261221|3D|3D SEMI RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "03:55 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SEMI RECLINERS",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACAS|41330|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "03:55 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|GPRH|36920|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "10:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|GPRH|36920|20261221|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "10:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|GPRH|37097|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "01:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|GPRH|37097|20261221|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "01:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|GPRH|37100|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|GPRH|37100|20261221|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|PVFS|50457|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "09:10 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50457|20261221|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "09:10 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50458|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "12:35 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|PVFS|50458|20261221|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "12:35 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50459|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "04:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|PVFS|50459|20261221|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "04:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50460|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "07:25 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|PVFS|50460|20261221|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "07:25 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50461|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "10:50 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|PVFS|50461|20261221|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "10:50 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15616|20261221|3D|LOUNGER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "09:05 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "LOUNGER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15616|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "09:05 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15616|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "09:05 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15616|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "09:05 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15619|20261221|3D|LOUNGER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "06:50 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "LOUNGER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15619|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "06:50 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ILKS|15619|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "06:50 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15619|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "06:50 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15620|20261221|3D|LOUNGER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "LOUNGER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15620|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|ILKS|15620|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15620|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CPHY|82787|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cineplanet Multiplex: Kompally",
-      "time": "04:40 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CVMU|6021|20261221|3D|3D PLATINUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Cineverse Multiplex: Uppal",
-      "time": "07:40 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D PLATINUM SOFA",
-      "price": "404.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|CVMU|6021|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Cineverse Multiplex: Uppal",
-      "time": "07:40 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90843|20261221|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "09:05 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90843|20261221|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "09:05 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90844|20261221|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "12:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90844|20261221|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "12:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90845|20261221|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "03:55 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90845|20261221|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "03:55 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90846|20261221|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "07:20 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90846|20261221|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "07:20 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90847|20261221|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "10:45 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90847|20261221|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "10:45 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58460|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "10:40 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58461|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "01:40 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58462|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "04:40 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58463|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "07:45 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58464|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "10:40 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35148|20261221|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "10:10 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35148|20261221|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "10:10 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35149|20261221|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "01:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35149|20261221|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "01:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35150|20261221|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "04:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|ASHN|35150|20261221|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "04:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35151|20261221|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "07:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35151|20261221|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "07:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35152|20261221|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "10:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35152|20261221|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "10:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AKYJ|36277|20261221|3D|ROYALE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "09:25 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "ROYALE",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AKYJ|36277|20261221|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "09:25 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AKYJ|36281|20261221|3D|ROYALE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "10:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "ROYALE",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AKYJ|36281|20261221|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "10:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17932|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17932|20261221|3D|PREMIUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PREMIUM SOFA",
-      "price": "195.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17932|20261221|3D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "GOLD",
-      "price": "170.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17932|20261221|3D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "SILVER",
-      "price": "70.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17933|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17933|20261221|3D|PREMIUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PREMIUM SOFA",
-      "price": "195.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17933|20261221|3D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "GOLD",
-      "price": "170.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17933|20261221|3D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "SILVER",
-      "price": "70.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17934|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17934|20261221|3D|PREMIUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PREMIUM SOFA",
-      "price": "195.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17934|20261221|3D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "GOLD",
-      "price": "170.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17934|20261221|3D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "SILVER",
-      "price": "70.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17935|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "09:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17935|20261221|3D|PREMIUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "09:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PREMIUM SOFA",
-      "price": "195.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17935|20261221|3D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "09:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "GOLD",
-      "price": "170.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17935|20261221|3D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "09:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "SILVER",
-      "price": "70.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|JJPP|35197|20261221|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "JP Cinemas: Chandanagar",
-      "time": "04:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|JJPP|35197|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "JP Cinemas: Chandanagar",
-      "time": "04:10 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13483|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|IOMH|13483|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13483|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13485|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "06:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|IOMH|13485|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "06:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13485|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "06:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13411|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13411|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13411|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|DVRR|4180|20261221|3D|3D LOWER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D LOWER BALCONY",
-      "price": "280.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|DVRR|4180|20261221|3D|3D UPPER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D UPPER BALCONY",
-      "price": "280.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|DVRR|4180|20261221|3D|3D FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D FIRST CLASS",
-      "price": "180.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|DVRR|4180|20261221|3D|3D SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SECOND CLASS",
-      "price": "130.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IPRS|19122|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Prism Mall, Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IPRS|19122|20261221|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Prism Mall, Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IPRS|19124|20261221|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Prism Mall, Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|IPRS|19124|20261221|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Prism Mall, Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34596|20261221|3D|Gold": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "10:30 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "Gold",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34596|20261221|3D|Silver": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "10:30 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "Silver",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34599|20261221|3D|Gold": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "04:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "Gold",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34599|20261221|3D|Silver": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "04:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "Silver",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34602|20261221|3D|Gold": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "Gold",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34602|20261221|3D|Silver": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "Silver",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6624|20261221|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6624|20261221|3D|3D BALCONY SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D BALCONY SOFA",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6624|20261221|3D|3D LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "11:15 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D LOWER CLASS",
-      "price": "80.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6625|20261221|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6625|20261221|3D|3D BALCONY SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D BALCONY SOFA",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6625|20261221|3D|3D LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D LOWER CLASS",
-      "price": "80.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16768|20261221|3D|3D SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "12:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SILVER",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16768|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "12:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16768|20261221|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "12:00 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16769|20261221|3D|3D SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "03:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SILVER",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16769|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "03:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16769|20261221|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "03:15 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16770|20261221|3D|3D SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D SILVER",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16770|20261221|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16770|20261221|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|260|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "09:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|260|20261221|3D|CLASSIS PLUS ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "09:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIS PLUS ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|260|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "09:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|260|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "09:00 AM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|261|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|261|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|261|20261221|3D|CLASSIS PLUS ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIS PLUS ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|261|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|263|20261221|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|263|20261221|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|263|20261221|3D|CLASSIS PLUS ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "CLASSIS PLUS ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|263|20261221|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261221",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|74031|20261223|3D|PLATINUM 3D": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "11:30 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PLATINUM 3D",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|74032|20261223|3D|PLATINUM 3D": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "02:50 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PLATINUM 3D",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|74033|20261223|3D|PLATINUM 3D": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "06:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PLATINUM 3D",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACPM|74034|20261223|3D|PLATINUM 3D": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Lakshmikala Cinepride: Moosapet",
-      "time": "09:45 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PLATINUM 3D",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ACAS|41373|20261223|3D|3D SEMI RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "03:55 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SEMI RECLINERS",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ACAS|41373|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "AAA Cinemas: Ameerpet",
-      "time": "03:55 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|GPRH|37128|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "10:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|GPRH|37128|20261223|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "10:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|GPRH|37124|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "01:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|GPRH|37124|20261223|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "01:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|GPRH|37127|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|GPRH|37127|20261223|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "GPR Multiplex: Nizampet, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|PVFS|50467|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "09:10 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50467|20261223|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "09:10 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50468|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "12:35 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|PVFS|50468|20261223|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "12:35 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50469|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "04:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|PVFS|50469|20261223|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "04:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50470|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "07:25 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|PVFS|50470|20261223|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "07:25 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50471|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "10:50 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PVFS|50471|20261223|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
-      "time": "10:50 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15626|20261223|3D|LOUNGER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "09:05 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "LOUNGER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15626|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "09:05 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15626|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "09:05 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15626|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "09:05 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15629|20261223|3D|LOUNGER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "06:50 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "LOUNGER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15629|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "06:50 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|ILKS|15629|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "06:50 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15629|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "06:50 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15630|20261223|3D|LOUNGER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "LOUNGER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15630|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15630|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ILKS|15630|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR Lakeshore PXL 4K Laser ATMOS DTS-X Y Junction",
-      "time": "10:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AMCA|75969|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian M Cube Mall: Attapur",
-      "time": "01:35 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AMCA|75969|20261223|3D|3D RECLINERS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian M Cube Mall: Attapur",
-      "time": "01:35 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D RECLINERS",
-      "price": "380.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|IGMH|90853|20261223|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "09:05 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90853|20261223|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "09:05 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90854|20261223|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "12:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90854|20261223|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "12:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90855|20261223|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "03:55 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90855|20261223|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "03:55 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90856|20261223|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "07:20 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90856|20261223|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "07:20 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90857|20261223|3D|ROYAL": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "10:45 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "ROYAL",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IGMH|90857|20261223|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: GSM Mall, Hyderabad",
-      "time": "10:45 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35196|20261223|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "10:10 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35196|20261223|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "10:10 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35197|20261223|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "01:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35197|20261223|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "01:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35198|20261223|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "04:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35198|20261223|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "04:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35199|20261223|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "07:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35199|20261223|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "07:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ASHN|35200|20261223|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "10:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "360.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ASHN|35200|20261223|3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cinemart: RC Puram",
-      "time": "10:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D PLATINUM",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CPHY|82829|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Cineplanet Multiplex: Kompally",
-      "time": "04:40 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AKYJ|36287|20261223|3D|ROYALE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "09:25 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "ROYALE",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AKYJ|36287|20261223|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "09:25 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AKYJ|36291|20261223|3D|ROYALE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "10:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "ROYALE",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|AKYJ|36291|20261223|3D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Ashoka One, 4K LASER Dolby ATMOS: Kukatpally",
-      "time": "10:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "EXECUTIVE",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|JJPP|35229|20261223|3D|3D SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "JP Cinemas: Chandanagar",
-      "time": "04:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SOFA",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|JJPP|35229|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "JP Cinemas: Chandanagar",
-      "time": "04:10 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58490|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "10:40 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58491|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "01:40 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58492|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "04:40 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58493|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "07:40 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ARMH|58494|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Radhika Multiplex: ECIL",
-      "time": "10:40 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13493|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "11:15 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|IOMH|13493|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "11:15 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13493|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "11:15 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13495|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "06:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13495|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "06:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13495|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "06:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13421|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "10:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13421|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "10:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IOMH|13421|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Odeon 4K, LASER, ATMOS, DTS-X: RTC X Roads",
-      "time": "10:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17940|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "11:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17940|20261223|3D|PREMIUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "11:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PREMIUM SOFA",
-      "price": "195.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17940|20261223|3D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "11:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "GOLD",
-      "price": "170.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17940|20261223|3D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "11:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "SILVER",
-      "price": "70.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17941|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "02:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17941|20261223|3D|PREMIUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "02:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PREMIUM SOFA",
-      "price": "195.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17941|20261223|3D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "02:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "GOLD",
-      "price": "170.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17941|20261223|3D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "02:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "SILVER",
-      "price": "70.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17942|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "06:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17942|20261223|3D|PREMIUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "06:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PREMIUM SOFA",
-      "price": "195.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17942|20261223|3D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "06:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "GOLD",
-      "price": "170.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17942|20261223|3D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "06:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "SILVER",
-      "price": "70.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17943|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "09:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17943|20261223|3D|PREMIUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "09:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PREMIUM SOFA",
-      "price": "195.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17943|20261223|3D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "09:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "GOLD",
-      "price": "170.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SNKH|17943|20261223|3D|SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Mukta A2 Sensation Cinema: Kairathabad",
-      "time": "09:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "SILVER",
-      "price": "70.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|DVRR|4188|20261223|3D|3D LOWER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D LOWER BALCONY",
-      "price": "280.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|DVRR|4188|20261223|3D|3D UPPER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D UPPER BALCONY",
-      "price": "280.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|DVRR|4188|20261223|3D|3D FIRST CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D FIRST CLASS",
-      "price": "180.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|DVRR|4188|20261223|3D|3D SECOND CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Devi 70MM 4K Laser & Dolby Atmos: RTC X Roads",
-      "time": "11:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SECOND CLASS",
-      "price": "130.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IPRS|19132|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Prism Mall, Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IPRS|19132|20261223|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Prism Mall, Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IPRS|19134|20261223|3D|RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Prism Mall, Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|IPRS|19134|20261223|3D|CLASSIC": {
-      "movie": "Avengers: Doomsday",
-      "venue": "INOX: Prism Mall, Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34598|20261223|3D|Gold": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "10:30 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "Gold",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34598|20261223|3D|Silver": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "10:30 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "Silver",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34601|20261223|3D|Gold": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "04:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "Gold",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34601|20261223|3D|Silver": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "04:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "Silver",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34604|20261223|3D|Gold": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "Gold",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|UKCC|34604|20261223|3D|Silver": {
-      "movie": "Avengers: Doomsday",
-      "venue": "UK Cineplex: Nacharam, Hyderabad",
-      "time": "10:30 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "Silver",
-      "price": "325.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SCHC|10512|20261223|3D|UPPER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "VLS Sridevi 2K A/C Dts: Chilakalguda",
-      "time": "06:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "UPPER BALCONY",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SCHC|10512|20261223|3D|LOWER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "VLS Sridevi 2K A/C Dts: Chilakalguda",
-      "time": "06:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "LOWER BALCONY",
-      "price": "180.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16799|20261223|3D|3D SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "12:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SILVER",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16799|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "12:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16799|20261223|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "12:00 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16800|20261223|3D|3D SILVER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "03:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D SILVER",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16800|20261223|3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "03:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D GOLD",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PSMJ|16800|20261223|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Movietime Cinemas: SKY Mall, Erragadda X Road",
-      "time": "03:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "400.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6632|20261223|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "11:15 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6632|20261223|3D|3D BALCONY SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "11:15 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D BALCONY SOFA",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6632|20261223|3D|3D LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "11:15 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D LOWER CLASS",
-      "price": "80.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6633|20261223|3D|3D RECLINER": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "02:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D RECLINER",
-      "price": "255.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6633|20261223|3D|3D BALCONY SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "02:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D BALCONY SOFA",
-      "price": "205.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|TRHY|6633|20261223|3D|3D LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Asian Tarakarama Cineplex: Kachiguda",
-      "time": "02:15 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "3D LOWER CLASS",
-      "price": "80.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|270|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "09:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|270|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "09:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|270|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "09:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|270|20261223|3D|CLASSIS PLUS ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "09:00 AM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIS PLUS ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|271|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|271|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|271|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|271|20261223|3D|CLASSIS PLUS ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "12:25 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIS PLUS ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|273|20261223|3D|RECLINER ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "RECLINER ROWS",
-      "price": "404.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|273|20261223|3D|CLASSIS PLUS ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIS PLUS ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|273|20261223|3D|PRIME ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "PRIME ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|PRHC|273|20261223|3D|CLASSIC ROWS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "PVR: HSR ARC Hyderabad",
-      "time": "07:05 PM",
-      "date": "20261223",
-      "format": "3D",
-      "cat": "CLASSIC ROWS",
-      "price": "345.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ALUC|8034|20261221|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8034|20261221|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8034|20261221|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8034|20261221|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|ALUC|8036|20261221|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8036|20261221|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8036|20261221|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8036|20261221|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|ALUC|8037|20261221|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8037|20261221|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8037|20261221|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8037|20261221|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261221",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|ALUC|8039|20261222|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8039|20261222|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8039|20261222|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8039|20261222|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ALUC|8041|20261222|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8041|20261222|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8041|20261222|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8041|20261222|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ALUC|8042|20261222|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8042|20261222|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8042|20261222|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8042|20261222|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261222",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ALUC|8044|20261223|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8044|20261223|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8044|20261223|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8044|20261223|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:30 AM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ALUC|8046|20261223|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8046|20261223|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|ALUC|8046|20261223|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8046|20261223|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:20 PM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ALUC|8047|20261223|DOLBY CINEMA 3D|3D PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D PLATINUM",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8047|20261223|DOLBY CINEMA 3D|3D GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD",
-      "price": "395.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8047|20261223|DOLBY CINEMA 3D|3D DIRECTOR CHOICE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D DIRECTOR CHOICE",
-      "price": "450.00",
-      "status": "0"
-    },
-    "Avengers: Doomsday|ALUC|8047|20261223|DOLBY CINEMA 3D|3D GOLD.": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "07:45 PM",
-      "date": "20261223",
-      "format": "DOLBY CINEMA 3D",
-      "cat": "3D GOLD.",
-      "price": "395.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|PRHN|259738|20261221|HDR By Barco|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "HDR By Barco",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|PRHN|259740|20261221|HDR By Barco|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "05:35 PM",
-      "date": "20261221",
-      "format": "HDR By Barco",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|PRHN|259742|20261221|HDR By Barco|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "11:40 PM",
-      "date": "20261221",
-      "format": "HDR By Barco",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|PRHN|259744|20261222|HDR By Barco|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "11:30 AM",
-      "date": "20261222",
-      "format": "HDR By Barco",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "1"
-    },
-    "Avengers: Doomsday|PRHN|259746|20261222|HDR By Barco|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "05:35 PM",
-      "date": "20261222",
-      "format": "HDR By Barco",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|PRHN|259748|20261222|HDR By Barco|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "11:40 PM",
-      "date": "20261222",
-      "format": "HDR By Barco",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|ALUC|8089|20261221|MS INFVSN 2D|PLATINUM": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:45 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "PLATINUM",
-      "price": "350.00",
-      "status": "2"
-    },
-    "Avengers: Doomsday|ALUC|8089|20261221|MS INFVSN 2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "09:45 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "GOLD",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CTNR|19846|20261221|MS INFVSN 2D|EXECUTIVE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
-      "time": "12:45 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CTNR|19846|20261221|MS INFVSN 2D|VIP": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Cinepolis: TNR North City, Suchitra, Hyderabad",
-      "time": "12:45 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
       "cat": "VIP",
       "price": "354.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRMO|27812|20261221|MS INFVSN 2D|Box A": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "11:30 AM",
+    "Dune: Part Three|MRAD|9846|20261221|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Miraj Cinemas: Anand Mall and Movies, Narsingi",
+      "time": "08:00 PM",
       "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Box A",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27812|20261221|MS INFVSN 2D|Box B": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Box B",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27812|20261221|MS INFVSN 2D|Balcony": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Balcony",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27812|20261221|MS INFVSN 2D|First Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "First Class",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27812|20261221|MS INFVSN 2D|Second Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Second Class",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27824|20261221|MS INFVSN 2D|Box A": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Box A",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27824|20261221|MS INFVSN 2D|Box B": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Box B",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27824|20261221|MS INFVSN 2D|Balcony": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Balcony",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27824|20261221|MS INFVSN 2D|First Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "First Class",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27824|20261221|MS INFVSN 2D|Second Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "02:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Second Class",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27818|20261221|MS INFVSN 2D|Box A": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Box A",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27818|20261221|MS INFVSN 2D|Box B": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Box B",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27818|20261221|MS INFVSN 2D|Balcony": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Balcony",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27818|20261221|MS INFVSN 2D|First Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "First Class",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27818|20261221|MS INFVSN 2D|Second Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "06:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Second Class",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27830|20261221|MS INFVSN 2D|Box A": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Box A",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27830|20261221|MS INFVSN 2D|Box B": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Box B",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27830|20261221|MS INFVSN 2D|Balcony": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Balcony",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27830|20261221|MS INFVSN 2D|First Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "First Class",
-      "price": "150.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRMO|27830|20261221|MS INFVSN 2D|Second Class": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sree Ramulu 70mm 4K Laser: Moosapet",
-      "time": "09:30 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "Second Class",
-      "price": "50.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CVMU|6023|20261221|MS INFVSN 2D|PLATINUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Cineverse Multiplex: Uppal",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "PLATINUM SOFA",
-      "price": "354.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|CVMU|6023|20261221|MS INFVSN 2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Cineverse Multiplex: Uppal",
-      "time": "11:30 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "GOLD",
+      "format": "2D",
+      "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "3"
     },
-    "Avengers: Doomsday|CVMU|6026|20261221|MS INFVSN 2D|PLATINUM SOFA": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Cineverse Multiplex: Uppal",
-      "time": "09:30 PM",
+    "Dune: Part Three|STHD|7609|20261221|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "12:30 PM",
       "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "PLATINUM SOFA",
-      "price": "354.00",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
       "status": "3"
     },
-    "Avengers: Doomsday|CVMU|6026|20261221|MS INFVSN 2D|GOLD": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Cineverse Multiplex: Uppal",
-      "time": "09:30 PM",
+    "Dune: Part Three|STHD|7609|20261221|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "12:30 PM",
       "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "GOLD",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7610|20261221|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "04:00 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7610|20261221|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "04:00 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7655|20261221|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "07:55 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7655|20261221|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "07:55 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7657|20261221|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "11:05 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7657|20261221|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "11:05 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5674|20261221|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "BALCONY-2",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5674|20261221|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5674|20261221|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5674|20261221|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "LOWER CLASS",
+      "price": "50.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5675|20261221|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "BALCONY-2",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5675|20261221|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5675|20261221|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5675|20261221|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "LOWER CLASS",
+      "price": "50.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5676|20261221|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "BALCONY-2",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5676|20261221|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5676|20261221|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5676|20261221|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "LOWER CLASS",
+      "price": "50.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5677|20261221|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "BALCONY-2",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5677|20261221|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5677|20261221|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5677|20261221|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261221",
+      "format": "2D",
+      "cat": "LOWER CLASS",
+      "price": "50.00",
+      "status": "3"
+    },
+    "Dune: Part Three|CMMA|10585|20261222|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "01:00 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "NORMAL",
       "price": "295.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2553|20261221|MS INFVSN 2D|UPPER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "UPPER BALCONY",
-      "price": "175.00",
+    "Dune: Part Three|CMMA|10585|20261222|2D|VIP": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "01:00 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "VIP",
+      "price": "354.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2553|20261221|MS INFVSN 2D|LOWER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "LOWER BALCONY",
-      "price": "175.00",
+    "Dune: Part Three|CMMA|10587|20261222|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "07:50 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "295.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2553|20261221|MS INFVSN 2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "DRESS CIRCLE",
+    "Dune: Part Three|CMMA|10587|20261222|2D|VIP": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "07:50 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "3"
+    },
+    "Dune: Part Three|MRAD|9866|20261222|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Miraj Cinemas: Anand Mall and Movies, Narsingi",
+      "time": "08:00 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7623|20261222|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "12:30 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7623|20261222|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "12:30 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7624|20261222|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "04:00 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7624|20261222|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "04:00 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7654|20261222|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "07:55 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7654|20261222|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "07:55 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7656|20261222|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "11:05 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7656|20261222|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "11:05 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5678|20261222|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "BALCONY-2",
       "price": "150.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2553|20261221|MS INFVSN 2D|LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "11:00 AM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
+    "Dune: Part Three|RKMH|5678|20261222|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5678|20261222|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5678|20261222|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261222",
+      "format": "2D",
       "cat": "LOWER CLASS",
       "price": "50.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2554|20261221|MS INFVSN 2D|UPPER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "UPPER BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCM|2554|20261221|MS INFVSN 2D|LOWER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "LOWER BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCM|2554|20261221|MS INFVSN 2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "DRESS CIRCLE",
+    "Dune: Part Three|RKMH|5679|20261222|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "BALCONY-2",
       "price": "150.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2554|20261221|MS INFVSN 2D|LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "02:15 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
+    "Dune: Part Three|RKMH|5679|20261222|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5679|20261222|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5679|20261222|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261222",
+      "format": "2D",
       "cat": "LOWER CLASS",
       "price": "50.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2555|20261221|MS INFVSN 2D|UPPER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
+    "Dune: Part Three|RKMH|5680|20261222|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
       "time": "06:00 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "UPPER BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCM|2555|20261221|MS INFVSN 2D|LOWER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "LOWER BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCM|2555|20261221|MS INFVSN 2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "06:00 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "DRESS CIRCLE",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "BALCONY-2",
       "price": "150.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2555|20261221|MS INFVSN 2D|LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
+    "Dune: Part Three|RKMH|5680|20261222|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
       "time": "06:00 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5680|20261222|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5680|20261222|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261222",
+      "format": "2D",
       "cat": "LOWER CLASS",
       "price": "50.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2556|20261221|MS INFVSN 2D|UPPER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "UPPER BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCM|2556|20261221|MS INFVSN 2D|LOWER BALCONY": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "LOWER BALCONY",
-      "price": "175.00",
-      "status": "3"
-    },
-    "Avengers: Doomsday|SRCM|2556|20261221|MS INFVSN 2D|DRESS CIRCLE": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
-      "cat": "DRESS CIRCLE",
+    "Dune: Part Three|RKMH|5681|20261222|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "BALCONY-2",
       "price": "150.00",
       "status": "3"
     },
-    "Avengers: Doomsday|SRCM|2556|20261221|MS INFVSN 2D|LOWER CLASS": {
-      "movie": "Avengers: Doomsday",
-      "venue": "Sai Ranga70MM 4KLaser Dolby7.1 AirCooled: Miyapur",
-      "time": "09:45 PM",
-      "date": "20261221",
-      "format": "MS INFVSN 2D",
+    "Dune: Part Three|RKMH|5681|20261222|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5681|20261222|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261222",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5681|20261222|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261222",
+      "format": "2D",
       "cat": "LOWER CLASS",
       "price": "50.00",
       "status": "3"
+    },
+    "Dune: Part Three|CMMA|10615|20261223|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "01:00 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "3"
+    },
+    "Dune: Part Three|CMMA|10615|20261223|2D|VIP": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "01:00 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "3"
+    },
+    "Dune: Part Three|CMMA|10617|20261223|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "07:50 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "295.00",
+      "status": "3"
+    },
+    "Dune: Part Three|CMMA|10617|20261223|2D|VIP": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Mantra Mall, Attapur",
+      "time": "07:50 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "VIP",
+      "price": "354.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7635|20261223|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "12:30 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7635|20261223|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "12:30 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7636|20261223|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "04:00 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7636|20261223|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "04:00 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7653|20261223|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "07:55 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7653|20261223|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "07:55 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7658|20261223|2D|NORMAL": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "11:05 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "NORMAL",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|STHD|7658|20261223|2D|EXECUTIVE": {
+      "movie": "Dune: Part Three",
+      "venue": "Cinepolis: Sudha Cinemas, Hyderabad",
+      "time": "11:05 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "EXECUTIVE",
+      "price": "225.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5682|20261223|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "BALCONY-2",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5682|20261223|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5682|20261223|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5682|20261223|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "11:30 AM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "LOWER CLASS",
+      "price": "50.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5683|20261223|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "BALCONY-2",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5683|20261223|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5683|20261223|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5683|20261223|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "02:30 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "LOWER CLASS",
+      "price": "50.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5684|20261223|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "BALCONY-2",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5684|20261223|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5684|20261223|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5684|20261223|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "06:00 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "LOWER CLASS",
+      "price": "50.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5685|20261223|2D|BALCONY-2": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "BALCONY-2",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5685|20261223|2D|BALCONY-1": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "BALCONY-1",
+      "price": "150.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5685|20261223|2D|DRESS CIRCLE": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "DRESS CIRCLE",
+      "price": "100.00",
+      "status": "3"
+    },
+    "Dune: Part Three|RKMH|5685|20261223|2D|LOWER CLASS": {
+      "movie": "Dune: Part Three",
+      "venue": "Rama Krishna 70mm: Abids",
+      "time": "09:15 PM",
+      "date": "20261223",
+      "format": "2D",
+      "cat": "LOWER CLASS",
+      "price": "50.00",
+      "status": "3"
+    },
+    "Dune: Part Three|PVFS|50418|20261221|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
+      "time": "12:00 PM",
+      "date": "20261221",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PVFS|50420|20261221|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
+      "time": "07:10 PM",
+      "date": "20261221",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIIC|37226|20261221|4DX|CLASSIC ROWS": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+      "time": "03:20 PM",
+      "date": "20261221",
+      "format": "4DX",
+      "cat": "CLASSIC ROWS",
+      "price": "590.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIIC|37228|20261221|4DX|CLASSIC ROWS": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+      "time": "10:30 PM",
+      "date": "20261221",
+      "format": "4DX",
+      "cat": "CLASSIC ROWS",
+      "price": "590.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIMH|38056|20261221|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Irrum Manzil, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261221",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIMH|38059|20261221|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Irrum Manzil, Hyderabad",
+      "time": "11:00 PM",
+      "date": "20261221",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "3"
+    },
+    "Dune: Part Three|PVFS|50423|20261222|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
+      "time": "12:00 PM",
+      "date": "20261222",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PVFS|50425|20261222|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
+      "time": "07:10 PM",
+      "date": "20261222",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIIC|37231|20261222|4DX|CLASSIC ROWS": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+      "time": "03:20 PM",
+      "date": "20261222",
+      "format": "4DX",
+      "cat": "CLASSIC ROWS",
+      "price": "590.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIIC|37233|20261222|4DX|CLASSIC ROWS": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+      "time": "10:30 PM",
+      "date": "20261222",
+      "format": "4DX",
+      "cat": "CLASSIC ROWS",
+      "price": "590.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIMH|38061|20261222|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Irrum Manzil, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261222",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIMH|38064|20261222|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Irrum Manzil, Hyderabad",
+      "time": "11:00 PM",
+      "date": "20261222",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "3"
+    },
+    "Dune: Part Three|PVFS|50428|20261223|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
+      "time": "12:00 PM",
+      "date": "20261223",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "3"
+    },
+    "Dune: Part Three|PVFS|50430|20261223|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Nexus Mall Kukatpally, Hyderabad",
+      "time": "07:10 PM",
+      "date": "20261223",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "3"
+    },
+    "Dune: Part Three|PIIC|37236|20261223|4DX|CLASSIC ROWS": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+      "time": "03:20 PM",
+      "date": "20261223",
+      "format": "4DX",
+      "cat": "CLASSIC ROWS",
+      "price": "590.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIIC|37238|20261223|4DX|CLASSIC ROWS": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR Superplex Inorbit: LUXE, PXL, 4DX: Cyberabad",
+      "time": "10:30 PM",
+      "date": "20261223",
+      "format": "4DX",
+      "cat": "CLASSIC ROWS",
+      "price": "590.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIMH|38066|20261223|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Irrum Manzil, Hyderabad",
+      "time": "12:15 PM",
+      "date": "20261223",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "2"
+    },
+    "Dune: Part Three|PIMH|38069|20261223|4DX|4DX": {
+      "movie": "Dune: Part Three",
+      "venue": "PVR: Irrum Manzil, Hyderabad",
+      "time": "11:00 PM",
+      "date": "20261223",
+      "format": "4DX",
+      "cat": "4DX",
+      "price": "413.00",
+      "status": "3"
+    },
+    "Dune: Part Three|ALUC|8035|20261221|DOLBY CINEMA 2D|PLATINUM": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261221",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "1"
+    },
+    "Dune: Part Three|ALUC|8035|20261221|DOLBY CINEMA 2D|DIRECTOR CHOICE": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261221",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "DIRECTOR CHOICE",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8035|20261221|DOLBY CINEMA 2D|GOLD": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261221",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "1"
+    },
+    "Dune: Part Three|ALUC|8035|20261221|DOLBY CINEMA 2D|GOLD.": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261221",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD.",
+      "price": "295.00",
+      "status": "2"
+    },
+    "Dune: Part Three|ALUC|8038|20261221|DOLBY CINEMA 2D|PLATINUM": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261221",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8038|20261221|DOLBY CINEMA 2D|DIRECTOR CHOICE": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261221",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "DIRECTOR CHOICE",
+      "price": "350.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8038|20261221|DOLBY CINEMA 2D|GOLD": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261221",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "0"
+    },
+    "Dune: Part Three|ALUC|8038|20261221|DOLBY CINEMA 2D|GOLD.": {
+      "movie": "Dune: Part Three",
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:10 PM",
+      "date": "20261221",
+      "format": "DOLBY CINEMA 2D",
+      "cat": "GOLD.",
+      "price": "295.00",
+      "status": "2"
     }
   },
   "dates": {
